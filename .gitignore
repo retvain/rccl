@@ -1,0 +1,24 @@
+﻿# Rust build
+target/
+
+# IDE (RustRover / JetBrains)
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs, temp
+*.log
+*.tmp
+*.bak
+*~
+*.swp
+*.swo
+
+.vscode/
+coverage/
+*.profraw
